@@ -255,6 +255,7 @@ If this saves you time, please ⭐ **star the repo** and share it. New directori
 - [NeonRev](https://neonrev.com/) - Large AI tools directory.
 - [NextGen Tools](https://www.nxgntools.com/) - Best AI tools and SaaS products.
 - [NoCode List](https://www.nocode.tech/) - No-code tools and resources.
+- [Noetio AI Marketing Tools](https://noetio.com/ai-marketing-tools) - Free directory of AI marketing tools with prices and free plans.
 
 ## O
 
