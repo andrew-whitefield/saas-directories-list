@@ -376,6 +376,7 @@ If this saves you time, please ⭐ **star the repo** and share it. New directori
 - [ToolFinder](https://toolfinder.co/) - Browse thousands of tools.
 - [toolfolio](https://toolfolio.io/) - Tools and resources in one place.
 - [ToolHub](https://toolhub.me/) - Hub for discovering tools and apps.
+- [Tool Index](https://toolindex.net/) - AI tools, SaaS and developer software, with free and paid listings.
 - [Toolify.ai](https://www.toolify.ai/) - AI companies and tools, auto-updated.
 - [Toolkitly](https://www.toolkitly.com/) - Tech tool discovery and discussion.
 - [Toollist](https://toollist.ai/) - Directory of AI tools.
