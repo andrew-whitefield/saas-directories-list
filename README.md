@@ -348,6 +348,7 @@ If this saves you time, please ⭐ **star the repo** and share it. New directori
 - [Startups Lab](https://startupslab.site/) - Showcase your startup.
 - [startuups](https://startuups.com/) - Launch platform for SaaS products.
 - [Stellar Launch](https://stellarlaunch.org/) - Keep getting discovered after launch day.
+- [Stepthrough AI Tools Directory](https://ynteractive.com/content/ai-tools) - Free AI tool directory with a submission API and MCP for agents.
 - [Stratup.ai](https://stratup.ai/) - AI-powered startup ideas and tools.
 - [Submit AI Tools](https://submitaitools.org/) - Discover and share AI tools.
 - [SubmitHunt](https://www.submithunt.com/) - Visual showcase for startups.
