@@ -121,6 +121,7 @@ If this saves you time, please ⭐ **star the repo** and share it. New directori
 - [ClaudePro Directory](https://claudepro.directory/) - Claude rules, MCP servers, and agents.
 - [Cloudbooklet AI](https://www.cloudbooklet.com/) - AI tools directory.
 - [Clutch.co](https://clutch.co/) - B2B ratings and reviews.
+- [CodeTrendy](https://codetrendy.com/) - Directory of new startups, dev tools, and online products.
 - [CogList AI](https://coglist.com/) - AI agents and tools for indie hackers.
 - [Cool Startups](https://coolstartups.io/) - Unique startup ideas and showcases.
 - [CrowdReviews](https://www.crowdreviews.com/) - B2B software and service reviews.
