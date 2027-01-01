@@ -357,6 +357,7 @@ If this saves you time, please ⭐ **star the repo** and share it. New directori
 ## T
 
 - [TapRefer](https://www.taprefer.com/) - Directory of affiliate programs.
+- [AffiliList](https://www.affililist.com/submit) - Curated directory of 1,000+ verified SaaS, AI, and tech affiliate programs with commission rates and cookie windows.
 - [.Tech AI Tools](https://ai.tech/) - AI tools and agents directory.
 - [Techjury](https://techjury.net/) - SaaS reviews and insights.
 - [TechnologyAdvice](https://technologyadvice.com/) - B2B software reviews and analysis.
